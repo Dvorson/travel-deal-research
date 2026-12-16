@@ -3,7 +3,7 @@
 Design trips around what is worth doing, then compare the real cost for the party. Use [Travel Experience Design](skills/travel-experience-design/SKILL.md) for experience-led routes, local activities, private tours, unusual stays and date-specific feasibility. The original, unchanged pricing skill remains available below for quote-led research and existing installs.
 
 ```bash
-npx skills add Dvorson/travel-deal-research --skill travel-experience-design
+npx skills add Dvorson/travel-experience-design --skill travel-experience-design
 ```
 
 See [the ecosystem review](skills/travel-experience-design/references/provenance.md). No API access, booking, or third-party installation is implied.
@@ -19,14 +19,14 @@ The skill focuses on the actual travel party and total trip cost. A cheap fare w
 With [Vercel's open Skills CLI](https://github.com/vercel-labs/skills), run:
 
 ```bash
-npx skills add Dvorson/travel-deal-research --skill research-travel-deals
+npx skills add Dvorson/travel-experience-design --skill research-travel-deals
 ```
 
 The installer lets you choose a supported agent. It installs into the current project by default. Add `-g` for installation across projects, or select an agent explicitly:
 
 ```bash
-npx skills add Dvorson/travel-deal-research --skill research-travel-deals -a codex
-npx skills add Dvorson/travel-deal-research --skill research-travel-deals -a claude-code
+npx skills add Dvorson/travel-experience-design --skill research-travel-deals -a codex
+npx skills add Dvorson/travel-experience-design --skill research-travel-deals -a claude-code
 ```
 
 The current Skills CLI requires Node.js 22.20 or later. See its [installation documentation](https://github.com/vercel-labs/skills#install-a-skill) for current requirements and options.
