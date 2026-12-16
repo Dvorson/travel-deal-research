@@ -1,4 +1,14 @@
-# Travel Deal Research
+# Travel Experience Design
+
+Design trips around what is worth doing, then compare the real cost for the party. Use [Travel Experience Design](skills/travel-experience-design/SKILL.md) for experience-led routes, local activities, private tours, unusual stays and date-specific feasibility. The original, unchanged pricing skill remains available below for quote-led research and existing installs.
+
+```bash
+npx skills add Dvorson/travel-deal-research --skill travel-experience-design
+```
+
+See [the ecosystem review](skills/travel-experience-design/references/provenance.md). No API access, booking, or third-party installation is implied.
+
+## Travel Deal Research (pricing companion)
 
 An installable agent skill for researching the cheapest **feasible, complete trip** before writing an itinerary. It combines flexible flight searches, overlooked accommodation sources, packages, local operators and realistic ground transport into one evidence-based workflow.
 

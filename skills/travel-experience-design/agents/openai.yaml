@@ -1,0 +1,4 @@
+interface:
+  display_name: "Travel Experience Design"
+  short_description: "Design, verify and price memorable trips"
+  default_prompt: "Use $travel-experience-design to compare experience-led routes, verify the important details and recommend the best fit."
